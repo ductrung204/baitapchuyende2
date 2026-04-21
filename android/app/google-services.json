@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "674009197627",
+    "project_id": "barberapp-9d298",
+    "storage_bucket": "barberapp-9d298.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674009197627:android:20658faba063f774d2801e",
+        "android_client_info": {
+          "package_name": "com.example.barberapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwGKJHmCjMmC1PcWm__5o-hT5uYxHQyso"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

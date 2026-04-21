@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>barber_app</title>
+</head>
+<body>
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-app.js";
+  import { getAuth } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-auth.js";
+  import { getFirestore } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDnsGs6xqsrhmdmQ2TlA2iAWCBB8o1t8sc",
+    authDomain: "barberapp-9d298.firebaseapp.com",
+    projectId: "barberapp-9d298",
+    storageBucket: "barberapp-9d298.firebasestorage.app",
+    messagingSenderId: "674809197627",
+    appId: "1:674809197627:web:4a0e18690f5eb60ad2801e",
+    measurementId: "G-M6ZC4HTMW1"
+  };
+
+  // Gán vào window object
+  window.firebaseApiKey = firebaseConfig.apiKey;
+  window.firebaseAuthDomain = firebaseConfig.authDomain;
+  window.firebaseProjectId = firebaseConfig.projectId;
+  window.firebaseStorageBucket = firebaseConfig.storageBucket;
+  window.firebaseMessagingSenderId = firebaseConfig.messagingSenderId;
+  window.firebaseAppId = firebaseConfig.appId;
+  window.firebaseConfig = firebaseConfig;
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+  
+  console.log("Firebase initialized successfully!");
+</script>
+<script src="main.dart.js" type="application/javascript"></script>
+</body>
+</html>
